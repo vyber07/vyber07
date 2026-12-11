@@ -81,6 +81,19 @@ A cybersecurity dataset for training and evaluating security LLMs — **~148k do
 
 </div>
 
+## 🎯 TryHackMe
+
+<div align="center">
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Vyber07-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Vyber07)
+![Level](https://img.shields.io/badge/Level-0x8%20Hacker-00ff88?style=for-the-badge)
+![Rooms](https://img.shields.io/badge/Rooms%20Completed-34-00ff88?style=for-the-badge)
+![Badges](https://img.shields.io/badge/Badges-7-00ff88?style=for-the-badge)
+
+**34 rooms completed** · **7 badges earned** · Highest streak: **6 days** · Capability score: **41** · Currently on the **Pre Security** learning path
+
+</div>
+
 ## 🤝 Connect With Me
 
 <div align="center">
