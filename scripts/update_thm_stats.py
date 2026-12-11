@@ -24,15 +24,21 @@ HEADERS = {
 
 
 def fetch():
-    for url in ENDPOINTS:
+    # Single endpoint, one retry after a pause: TryHackMe rate-limits
+    # shared CI IPs (HTTP 429 seen 2026-12-11), so keep requests minimal.
+    import time
+
+    for attempt in range(2):
         try:
-            req = urllib.request.Request(url, headers=HEADERS)
+            req = urllib.request.Request(ENDPOINTS[0], headers=HEADERS)
             with urllib.request.urlopen(req, timeout=30) as resp:
                 data = json.loads(resp.read().decode("utf-8", "replace"))
             if isinstance(data, dict) and data:
                 return data
         except Exception as exc:  # noqa: BLE001 - keep old numbers on any failure
-            print(f"fetch failed for {url}: {exc}", file=sys.stderr)
+            print(f"fetch attempt {attempt + 1} failed: {exc}", file=sys.stderr)
+            if attempt == 0:
+                time.sleep(45)
     return None
 
 
